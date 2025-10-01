@@ -1,0 +1,1 @@
+This is the data used for the STA200 course at the University of Gothenburg.
